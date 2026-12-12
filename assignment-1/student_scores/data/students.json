@@ -1,0 +1,14 @@
+[
+  {"id": 1,  "name": "Aarav",   "scores": {"Maths": 88, "Physics": 79, "Chemistry": 84, "English": 91}},
+  {"id": 2,  "name": "Diya",    "scores": {"Maths": 95, "Physics": 92, "Chemistry": 89, "English": 86}},
+  {"id": 3,  "name": "Kabir",   "scores": {"Maths": 62, "Physics": 58, "Chemistry": 71, "English": 77}},
+  {"id": 4,  "name": "Ananya",  "scores": {"Maths": 74, "Physics": 81, "Chemistry": 69, "English": 88}},
+  {"id": 5,  "name": "Vihaan",  "scores": {"Maths": 81, "Physics": 85, "Chemistry": 90, "English": 72}},
+  {"id": 6,  "name": "Ishita",  "scores": {"Maths": 56, "Physics": 49, "Chemistry": 61, "English": 83}},
+  {"id": 7,  "name": "Reyansh", "scores": {"Maths": 91, "Physics": 87, "Chemistry": null, "English": 79}},
+  {"id": 8,  "name": "Saanvi",  "scores": {"Maths": 69, "Physics": 73, "Chemistry": 78, "English": 94}},
+  {"id": 9,  "name": "Arjun",   "scores": {"Maths": 84, "Physics": 76, "Chemistry": 72, "English": 68}},
+  {"id": 10, "name": "Meera",   "scores": {"Maths": 77, "Physics": 70, "Chemistry": 82, "English": 89}},
+  {"id": 11, "name": "Rohan",   "scores": {"Maths": 48, "Physics": 55, "Chemistry": 52, "English": 64}},
+  {"id": 12, "name": "Tara",    "scores": {"Maths": 99, "Physics": 94, "Chemistry": 96, "English": 90}}
+]

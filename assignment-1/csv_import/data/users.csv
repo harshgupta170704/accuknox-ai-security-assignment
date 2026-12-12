@@ -1,0 +1,15 @@
+Name,Email,City
+Aarav Sharma,aarav.sharma@example.com,Bhopal
+Diya Patel,diya.patel@example.com,Ahmedabad
+  Kabir   Mehta  , KABIR.MEHTA@Example.com ,Mumbai
+Ananya Iyer,ananya.iyer@example.in,Chennai
+Vihaan Reddy,vihaan.reddy@example.com,Hyderabad
+Ishita Verma,ishita.verma@,Delhi
+,no.name@example.com,Pune
+Reyansh Gupta,reyansh.gupta@example.com,Indore
+Diya Patel,DIYA.PATEL@example.com,Ahmedabad
+Saanvi Nair,saanvi..nair@example.com,Kochi
+"Rao, Arjun",arjun.rao@example.co.uk,Bengaluru
+Robert'); DROP TABLE users;--,bobby.tables@example.com,Pune
+Meera Joshi,,Jaipur
+Tara Singh,tara.singh@example.com,Lucknow
